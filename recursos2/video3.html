@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Animal Crossing Gamecube Soundtrack</title>
+    <style>
+        body {
+            background-color: lightcyan;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Original Soundtrack</h2>
+
+<video id="video3" src="video3.mp4" width="50%" controls>
+</video>
+
+<br><br>
+
+<button onclick="velocidad(2)">X2</button>
+<button onclick="velocidad(0.5)">X0.5</button>
+<br><br>
+<button onclick="playVideo()">PLAY</button>
+<button onclick="stopVideo()">STOP</button>
+
+<script>
+    var video = document.getElementById("video3");
+
+    function velocidad(p) {
+        video.playbackRate = p;
+    }
+
+    function playVideo() {
+        video.play();
+    }
+
+    function stopVideo() {
+        video.pause();
+        video.currentTime = 0; // vuelve al inicio
+    }
+</script>
+
+<div style="margin-top: 20px;">
+    <a href="index.html" style="font-size: 20px;">
+        Volver al inicio
+    </a>
+</div>
+
+</body>
+</html>
